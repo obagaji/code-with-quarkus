@@ -3,6 +3,7 @@ package org.acme;
 
 import jakarta.enterprise.context.Dependent;
 import jakarta.inject.Inject;
+import org.acme.entity.Person;
 
 @Dependent
 public class GeneratingClass {
@@ -21,6 +22,9 @@ public class GeneratingClass {
                 .cost(12.00)
                 .fullName("Musa Daniel")
                 .personAddress("Nigeria Benue Agatu")
+                .state("Benue")
+                .country("Nigeria")
+                .street("Agatu")
                 .build();
         return person;
     }
@@ -28,5 +32,6 @@ public class GeneratingClass {
     {
         return generatePerson(person);
     }
+
 
 }
